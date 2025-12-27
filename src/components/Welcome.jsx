@@ -1,5 +1,3 @@
-/* eslint-disable no-unused-vars */
-import { Subtitles } from "lucide-react"
 import { useRef } from "react"
 import gsap from 'gsap'
 import { useGSAP } from "@gsap/react"
